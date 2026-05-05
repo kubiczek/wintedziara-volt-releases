@@ -1,2 +1,2 @@
-# wintedziara-volt-releases
-Wintedziara Volt — installers and auto-update channel. Source is private.
+# volta-releases
+Volta — installers and auto-update channel. Source is private.
